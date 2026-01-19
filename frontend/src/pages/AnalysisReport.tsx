@@ -4,7 +4,7 @@ import { api } from '../lib/api';
 import { ScoreGauge } from '../components/ScoreGauge';
 import { SeverityChart } from '../components/SeverityChart';
 import { MetricCard } from '../components/MetricCard';
-import { AlertCircle, FileText, CheckCircle, Clock } from 'lucide-react';
+import { AlertCircle, FileText, CheckCircle } from 'lucide-react';
 import clsx from 'clsx';
 import { useState } from 'react';
 
